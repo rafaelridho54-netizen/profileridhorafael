@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridho Rafael | Portofolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #f9fafb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        header h1 {
+            font-size: 36px;
+            font-weight: 600;
+        }
+
+        header p {
+            margin-top: 10px;
+            color: #555;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 25px;
+            color: #111827;
+        }
+
+        .about p {
+            max-width: 700px;
+            color: #4b5563;
+        }
+
+        .skills,
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ffffff;
+            border-top: 1px solid #e5e7eb;
+            font-size: 14px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ridho Rafael</h1>
+    <p>Siswa Teknik Jaringan Komputer dan Telekomunikasi</p>
+    <p>SMKS 1 Barunawati</p>
+</header>
+
+<section class="about">
+    <h2>Tentang Saya</h2>
+    <p>
+        Saya adalah siswa jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT)
+        di SMKS 1 Barunawati. Saya memiliki minat di bidang teknologi, jaringan komputer,
+        dan pengembangan web dasar. Terbiasa bekerja secara rapi, teliti, dan bertanggung jawab.
+    </p>
+</section>
+
+<section>
+    <h2>Keahlian</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Perakitan PC</h3>
+            <p>Merakit, memasang, dan mengecek komponen komputer agar dapat berfungsi dengan baik.</p>
+        </div>
+        <div class="card">
+            <h3>Instalasi Jaringan</h3>
+            <p>Instalasi kabel jaringan LAN serta konfigurasi dasar jaringan.</p>
+        </div>
+        <div class="card">
+            <h3>Topologi Jaringan</h3>
+            <p>Memahami dan menerapkan topologi jaringan seperti star, bus, dan ring.</p>
+        </div>
+        <div class="card">
+            <h3>Web Dasar</h3>
+            <p>Membuat website sederhana menggunakan HTML dan CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Projek</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Merakit PC</h3>
+            <p>
+                Melakukan perakitan PC mulai dari pemasangan motherboard,
+                prosesor, RAM, storage, hingga pengujian sistem.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Instalasi Kabel Jaringan</h3>
+            <p>
+                Instalasi kabel LAN (UTP), crimping RJ45,
+                dan pengujian koneksi jaringan.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Topologi Jaringan</h3>
+            <p>
+                Mempelajari dan memahami penerapan topologi jaringan
+                untuk kebutuhan jaringan sekolah dan lab.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Website Sederhana</h3>
+            <p>
+                Membuat website sederhana menggunakan HTML dan CSS
+                sebagai dasar pengembangan web.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ridho Rafael | Portofolio
+</footer>
+
+</body>
+</html>
